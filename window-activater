@@ -1,17 +1,17 @@
-# This script is hosted on https://get.activated.win for https://massgrave.dev
+# This script is hosted on https://github.com
 
-# Having trouble launching this script? Check https://massgrave.dev for help.
+# Having trouble launching this script? Check https://discord.gg/N5afb5a563 for help.
 
 if (-not $args) {
     Write-Host
-    Write-Host 'Need help? Check our homepage: ' -NoNewline
-    Write-Host 'https://massgrave.dev' -ForegroundColor Green
+    Write-Host 'Need help? Check our Discord Server: ' -NoNewline
+    Write-Host 'https://discord.gg/N5afb5a563' -ForegroundColor Green
     Write-Host
 }
 
 & {
     $psv = (Get-Host).Version.Major
-    $troubleshoot = 'https://massgrave.dev/troubleshoot'
+    $troubleshoot = 'https://discord.gg/N5afb5a563'
 
     if ($ExecutionContext.SessionState.LanguageMode.value__ -ne 0) {
         $ExecutionContext.SessionState.LanguageMode
