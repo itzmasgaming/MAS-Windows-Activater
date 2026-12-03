@@ -97,7 +97,6 @@ if (-not $args) {
     $hash = [BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($stream)) -replace '-'
     if ($hash -ne $releaseHash) {
         Write-Warning "Something is Wrong"
-        $response = $null
     }
 
     # Check for AutoRun registry which may create issues with CMD
